@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adrian Chesneau</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top">Adrian Chesneau</a>
+    <ul>
+      <li><a href="#profil">Profil</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="intro" id="top">
+  <canvas id="relief" aria-hidden="true"></canvas>
+  <h1 class="sr">Adrian Chesneau</h1>
+  <a class="down" href="#intro" aria-label="Découvrir le profil">↓</a>
+</header>
+
+<main class="wrap">
+  <div class="pitch" id="intro">
+    <div>
+      <div class="id">
+        <img class="avatar" src="photo.jpg" alt="Portrait d’Adrian Chesneau" width="96" height="96">
+        <div>
+          <p class="role">Développeur web &amp; application · Bordeaux</p>
+          <h2>Adrian Chesneau</h2>
+        </div>
+      </div>
+      <p class="lede">Étudiant en Bachelor Concepteur Développeur à l’Efrei. Je conçois et je code des applications full-stack, de la maquette Figma jusqu’à la base PostgreSQL.</p>
+      <div class="actions">
+        <a class="btn main" href="#contact">Me contacter</a>
+        <a class="btn" href="https://github.com/xXDarkAdouXx" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/adrian-chesneau-288375149" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a>
+      </div>
+    </div>
+    <aside class="ticket" aria-label="Disponibilité">
+      <div class="stub"><small>Départ</small><b>27</b><span>avr. 2027</span></div>
+      <div class="tmain">
+        <p class="seek">Recherche de stage</p>
+        <h3>Développeur appli / web</h3>
+        <dl>
+          <div><dt>Durée</dt><dd>2 mois</dd></div>
+          <div><dt id="days-l">Embarquement</dt><dd id="days">—</dd></div>
+        </dl>
+      </div>
+    </aside>
+  </div>
+
+  <section id="profil">
+    <div class="head"><h2>Profil</h2></div>
+    <div class="profil">
+      <div class="bio">
+        <p>Du bac pro Systèmes numériques au bachelor à l’Efrei, en passant par un BTS SIO, un bootcamp full-stack et une année au CESI, je me suis construit pas à pas dans le développement. Ce parcours m’a rendu <strong>persévérant</strong> : quand un problème résiste, je cherche jusqu’à comprendre d’où il vient.</p>
+        <p>De nature <strong>curieuse</strong>, j’aime découvrir de nouveaux outils et les mettre en pratique dans mes projets personnels, que je mène en <strong>autonomie</strong> de bout en bout, de la maquette à la mise en base de données.</p>
+        <p>Je suis aussi à l’aise en équipe : les hackathons de l’Efrei m’ont appris à travailler de façon <strong>collaborative</strong>, à partir d’un besoin pour arriver à un produit utilisable.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Formation actuelle</dt><dd>Bachelor Concepteur Développeur, Efrei</dd></div>
+        <div><dt>Spécialité</dt><dd>Applications web full-stack, JavaScript et TypeScript</dd></div>
+        <div><dt>Localisation</dt><dd>Bordeaux · Permis B</dd></div>
+        <div><dt>Disponibilité</dt><dd>Stage de 2 mois dès le 27 avril 2027</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="projets">
+    <div class="head"><h2>Projets</h2><p>Cliquez sur une carte pour la retourner.</p></div>
+    <div class="projects">
+      <article class="flip">
+        <div class="flip-in" role="button" tabindex="0" aria-pressed="false" aria-label="Retourner la carte : application de recommandation de restaurants">
+          <div class="face light">
+            <div class="kind">Projet personnel · Application web full-stack</div>
+            <h3>Application communautaire de recommandation de restaurants</h3>
+            <ul class="feat">
+              <li>Fil d’actualité</li><li>Messagerie en temps réel</li><li>Carte interactive</li>
+              <li>Notes et avis</li><li>Authentification sécurisée</li><li>Recherche via Google Places</li>
+            </ul>
+            <div class="hint">Voir le détail</div>
+          </div>
+          <div class="face light back">
+            <div class="kind">Le projet</div>
+            <h3>Partager ses bonnes adresses</h3>
+            <p>Une plateforme où chacun partage ses bonnes adresses, les note et en discute en direct. Conception, base de données, API et interface réalisées de bout en bout.</p>
+            <div class="chips">
+              <span class="chip">Next.js App Router</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Tailwind CSS</span><span class="chip">PostgreSQL</span><span class="chip">Prisma</span><span class="chip">JWT</span><span class="chip">Pusher</span><span class="chip">Google Places API</span>
+            </div>
+            <div class="hint">Retourner</div>
+          </div>
+        </div>
+      </article>
+      <article class="flip">
+        <div class="flip-in" role="button" tabindex="0" aria-pressed="false" aria-label="Retourner la carte : hackathons Efrei">
+          <div class="face dark">
+            <div class="kind">Hackathons Efrei · Travail en équipe</div>
+            <h3>Sensibiliser les ados aux dérives de l’IA</h3>
+            <ul class="feat">
+              <li>Deux applications web ludiques</li><li>OS virtuel simulé</li><li>Réseaux sociaux fictifs</li><li>Repérer biais et emprise des algorithmes</li>
+            </ul>
+            <div class="hint">Voir le détail</div>
+          </div>
+          <div class="face dark back">
+            <div class="kind">Le projet</div>
+            <h3>Avok’IA et Obsess’IA</h3>
+            <p>Deux applications web ludiques pour aider collégiens et lycéens à repérer les biais, l’emprise des algorithmes et les dérives de l’IA. Les joueurs naviguent dans des interfaces simulées : un OS virtuel et des réseaux sociaux fictifs.</p>
+            <div class="pair">
+              <div><b>Avok’IA</b><span>2025</span></div>
+              <div><b>Obsess’IA</b><span>2026</span></div>
+            </div>
+            <div class="hint">Retourner</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="parcours">
+    <div class="head"><h2>Parcours</h2></div>
+    <ol class="edu">
+      <li><time>Sept. 2025 → juin 2028</time><div><h4>Bachelor Concepteur Développeur Web / Application</h4><div class="org">Efrei, école d’ingénieurs informatique</div></div><span class="tag now">En cours</span></li>
+      <li><time>Sept. 2024 → juin 2025</time><div><h4>Bachelor Concepteur Développeur d’Applications</h4><div class="org">CESI, école d’ingénieurs</div></div><span class="tag">Alternance</span></li>
+      <li><time>Janv. → mars 2024</time><div><h4>Développeur full-stack web et mobile</h4><div class="org">La Capsule</div></div><span class="tag">Bootcamp</span></li>
+      <li><time>2021 → 2022</time><div><h4>BTS SIO, option SLAM</h4><div class="org">Lycée Bertran de Born</div></div><span></span></li>
+      <li><time>2017 → 2021</time><div><h4>Bac Pro Systèmes numériques, option RISC</h4><div class="org">Lycée Saint-Genès</div></div><span></span></li>
+    </ol>
+  </section>
+
+  <section id="stack">
+    <div class="head"><h2>Stack technique</h2></div>
+    <div class="groups" id="groups"></div>
+  </section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <div class="cgrid">
+      <div>
+        <h2>Un projet ? Un stage ? Une alternance ? Parlons-en.</h2>
+        <p class="intro-t">Laissez-moi un message, je vous réponds rapidement.</p>
+      </div>
+      <form class="form" id="cform" novalidate>
+        <div class="row2">
+          <div><label for="f-name">Nom</label><input id="f-name" name="name" autocomplete="name" placeholder="Votre nom"></div>
+          <div><label for="f-mail">E-mail</label><input id="f-mail" name="email" type="email" autocomplete="email" placeholder="vous@exemple.fr"></div>
+        </div>
+        <fieldset>
+          <legend>Objet</legend>
+          <div class="kinds">
+            <label><input type="radio" name="kind" value="Projet" checked><span>Projet</span></label>
+            <label><input type="radio" name="kind" value="Stage"><span>Stage</span></label>
+            <label><input type="radio" name="kind" value="Alternance"><span>Alternance</span></label>
+            <label><input type="radio" name="kind" value="Autre"><span>Autre</span></label>
+          </div>
+        </fieldset>
+        <div><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="Parlez-moi de votre besoin…"></textarea></div>
+        <p class="err" id="f-err" role="alert"></p>
+        <a class="send" id="f-send" href="mailto:adrian.chesneau@gmail.com" target="_blank" rel="noopener">Envoyer le message</a>
+        <p class="note">Le bouton ouvre votre messagerie avec le message prêt. Si rien ne s’ouvre, <button type="button" id="f-copy">copiez le message</button> et envoyez-le à <span id="f-addr">adrian.chesneau@gmail.com</span>.</p>
+      </form>
+    </div>
+    <div class="foot"><span>© 2026 Adrian Chesneau</span></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
